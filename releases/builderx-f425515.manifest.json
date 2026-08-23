@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "builderx.release.v1",
+  "release": "f425515",
+  "sourceProject": "developer",
+  "sourceRevision": "f42551573029cf11757f2ff57fa16ca810f6fe58",
+  "createdAt": "2026-08-23T08:44:16Z",
+  "fileCount": 625,
+  "archive": "builderx-f425515.tar.gz",
+  "archiveSha256": "8cc47186affbbbd6db872ec6352e0b3fceca486602dc25e10b8c9633aa7a5ea1",
+  "frontendManifest": "frontend/dist/.vite/manifest.json",
+  "aiTransport": "mysql",
+  "aiTransportHelper": "tools/builderx-ai-job.php",
+  "bridgeCompanionManifest": "tools/builderx-bridge/builderx-companion.manifest.json",
+  "bridgeCompanionVersion": "2.0.4",
+  "bridgeCompanionSha256": "73c5ad5958ad927c23cee789cc32a46a62e9528a36f6d63e3744f1d95df71202"
+}

@@ -1,0 +1,15 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:builderX_phase_manager_clean|releases|\.builderx-template[^/]*)(?:/|$) - [F,L,NC]
+</IfModule>
+
+<IfModule mod_authz_core.c>
+    Require local
+
+    <FilesMatch "^(?!index\.php$|download-codex-bridge\.php$).+">
+        Require all denied
+    </FilesMatch>
+</IfModule>

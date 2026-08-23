@@ -1,0 +1,7 @@
+config.local.php
+.builderx-acceptance-*
+.builderx-template-before-*
+.builderx-template-previous-*
+.builderx-template-refresh-*
+*.session
+*.log
